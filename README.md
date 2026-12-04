@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @yyiyis, a postgraduate in CAMS PUMC
+- 👋 Hi, I’m @yyiyis, a PhD Candidate in CAMS PUMC
 - 👀 I’m interested in statistics and epidemiology, and using R (with markdown/Quarto)in study and work
 - 🌱 I’m currently learning data science   
 - 💞️ I’m looking to collaborate on data science, global data, clinical data......
